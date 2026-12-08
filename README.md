@@ -1,4 +1,9 @@
-<h1 align="center">Aristotle</h1>
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/images/wordmark-dark.svg">
+    <img src="docs/images/wordmark-light.svg" alt="Aristotle" width="216">
+  </picture>
+</h1>
 
 <p align="center">
   A new library and reader for the Kindle Paperwhite 4.
