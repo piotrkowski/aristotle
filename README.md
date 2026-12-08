@@ -18,8 +18,10 @@
 </p>
 
 <p align="center">
-  <img src="docs/images/readme-light.png#gh-light-mode-only" alt="Aristotle on a Kindle Paperwhite 4: the library, a page of Aristotle's Nicomachean Ethics in English, and the dictionary popup for the Greek word ἀγαθοῦ">
-  <img src="docs/images/readme-dark.png#gh-dark-mode-only" alt="Aristotle on a Kindle Paperwhite 4 in night mode: the library, a page of Aristotle's Nicomachean Ethics in English, and the dictionary popup for the Greek word ἀγαθοῦ">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/images/readme-dark.png">
+    <img src="docs/images/readme-light.png" alt="Aristotle on a Kindle Paperwhite 4: the library, a page of Aristotle's Nicomachean Ethics in English, and the dictionary popup for the Greek word ἀγαθοῦ">
+  </picture>
 </p>
 
 <p align="center"><a href="docs/screenshots.md">More screenshots</a></p>
@@ -92,6 +94,6 @@ GNU AGPL 3.0 or later, like Plato. See [LICENSE](LICENSE). [THIRD_PARTY.md](THIR
 - Wiktionary dictionaries via [wiktionary_stardict](https://github.com/xxyzz/wiktionary_stardict) ([CC BY-SA](https://creativecommons.org/licenses/by-sa/4.0/))
 - Sample books from [Project Gutenberg](https://www.gutenberg.org)
 
-Aristotle contains no exploit or DRM-removal code, and it opens only DRM-free books. It uses the e-ink waveforms and firmware already on the device and never ships them or copies them off it.
+<sub>Aristotle contains no exploit or DRM-removal code, and it opens only DRM-free books. It uses the e-ink waveforms and firmware already on the device and never ships them or copies them off it.</sub>
 
-Aristotle is not affiliated with, endorsed or sponsored by Amazon. Kindle, Paperwhite and related marks are trademarks of Amazon.com, Inc. or its affiliates.
+<sub>Aristotle is not affiliated with, endorsed or sponsored by Amazon. Kindle, Paperwhite and related marks are trademarks of Amazon.com, Inc. or its affiliates.</sub>
