@@ -54,16 +54,28 @@ padding = 32
 border = "#ffffff/26"
 shadows = [[1, 2, 0.30], [8, 16, 0.45]]
 
+# The README's hero: flat screens with only the hairline, and no margin
+# beyond what the hairline's antialiasing needs.
+[style.readme]
+shadows = []
+padding = 4
+
+[style.readme-night]
+border = "#ffffff/26"
+shadows = []
+padding = 4
+
 # README: library, English page, Greek dictionary popup. 536 px is half the
 # panel width, so the README shows the panel's pixels at 2x density.
 [[output]]
 name = "readme-light.png"
+style = "readme"
 screen_width = 536
 inputs = ["day-library.png", "day-english-page.png", "day-greek-popup.png"]
 
 [[output]]
 name = "readme-dark.png"
-style = "night"
+style = "readme-night"
 screen_width = 536
 inputs = ["night-library.png", "night-english-page.png", "night-greek-popup.png"]
 
