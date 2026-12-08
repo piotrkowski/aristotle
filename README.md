@@ -1,8 +1,6 @@
 <h1 align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/images/wordmark-dark.svg">
-    <img src="docs/images/wordmark-light.svg" alt="Aristotle" width="248">
-  </picture>
+  <img src="docs/images/wordmark-light.svg#gh-light-mode-only" alt="Aristotle" width="248">
+  <img src="docs/images/wordmark-dark.svg#gh-dark-mode-only" alt="Aristotle" width="248">
 </h1>
 
 <p align="center">
@@ -18,10 +16,8 @@
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/images/readme-dark.png">
-    <img src="docs/images/readme-light.png" alt="Aristotle on a Kindle Paperwhite 4: the library, a page of Aristotle's Nicomachean Ethics in English, and the dictionary popup for the Greek word ἀγαθοῦ">
-  </picture>
+  <img src="docs/images/readme-light.png#gh-light-mode-only" alt="Aristotle on a Kindle Paperwhite 4: the library, a page of Aristotle's Nicomachean Ethics in English, and the dictionary popup for the Greek word ἀγαθοῦ">
+  <img src="docs/images/readme-dark.png#gh-dark-mode-only" alt="Aristotle on a Kindle Paperwhite 4 in night mode: the library, a page of Aristotle's Nicomachean Ethics in English, and the dictionary popup for the Greek word ἀγαθοῦ">
 </p>
 
 <p align="center"><a href="docs/screenshots.md">More screenshots</a></p>
