@@ -1,17 +1,12 @@
 <h1 align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/images/wordmark-dark.svg">
-    <img src="docs/images/wordmark-light.svg" alt="Aristotle" width="216">
+    <img src="docs/images/wordmark-light.svg" alt="Aristotle" width="248">
   </picture>
 </h1>
 
 <p align="center">
   A new library and reader for the Kindle Paperwhite 4.
-</p>
-
-<p align="center">
-  <a href="https://github.com/piotrkowski/aristotle/actions/workflows/ci.yml"><img src="https://github.com/piotrkowski/aristotle/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/licence-AGPL--3.0-blue" alt="Licence: AGPL-3.0"></a>
 </p>
 
 <p align="center">
