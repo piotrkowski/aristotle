@@ -24,12 +24,17 @@
 
 Aristotle replaces the Kindle's stock Java interface. While it runs, the store, the web browser and 12 background services for Amazon's cloud and telemetry are stopped. Quitting Aristotle brings the stock interface back. Aristotle connects only to the sync server and catalogs you add, and books can also be copied over USB. An older Paperwhite still has a good screen and battery, and this keeps it useful instead of buying a new e-reader. Less runs in the background, much less memory is used, and the Kindle feels like it is actually yours.
 
-The Paperwhite 4 has 512 MB of RAM, of which 490 MB is usable.
+<p align="center">The Paperwhite 4 has 512 MB of RAM, of which 490 MB is usable.</p>
 
-| Memory | Stock | Aristotle |
-|---|--:|--:|
-| RAM used by the interface | about 200 MB | **14.5 MB** |
-| RAM free while reading | about 240 MB | **about 380 MB** |
+<table align="center">
+  <thead>
+    <tr><th align="left">Memory</th><th align="right">Stock</th><th align="right">Aristotle</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>RAM used by the interface</td><td align="right">about 200 MB</td><td align="right"><b>14.5 MB</b></td></tr>
+    <tr><td>RAM free while reading</td><td align="right">about 240 MB</td><td align="right"><b>about 380 MB</b></td></tr>
+  </tbody>
+</table>
 
 ## Features
 
