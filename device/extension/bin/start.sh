@@ -38,6 +38,20 @@ fail() {
 [ -f "$BASE/guard.sh" ] || fail "guard.sh missing in extension"
 . "$BASE/guard.sh"
 device_guard || exit 1
+
+# With the agent installed, boot.sh already runs usb0 and its own dropbear on
+# $DEV_IP:22 in net mode; a second dropbear here cannot bind the port. The
+# agent's keys come from its root-only state directory (agent/install.sh), not
+# from the USB drive, so new keys need Install agent, not this script.
+AGENT_PIDFILE=$R/var/local/aristotle/dropbear.pid
+agent_pid=
+[ ! -r "$AGENT_PIDFILE" ] || read -r agent_pid < "$AGENT_PIDFILE"
+if [ -n "$agent_pid" ] && kill -0 "$agent_pid" 2> /dev/null &&
+    grep -q dropbear "/proc/$agent_pid/cmdline" 2> /dev/null; then
+    say "usbnet: the agent's SSH is up: ssh root@$DEV_IP (new keys: Install agent)"
+    exit 0
+fi
+
 [ -x "$KO/dropbear" ] || fail "KOReader dropbear not found"
 [ -s "$BASE/authorized_keys" ] || fail "authorized_keys missing in extension"
 

@@ -366,6 +366,29 @@ wait "$child"
     echo "$r"
 }
 
+echo "bin/start.sh with the agent's dropbear up"
+r=$(installed agentssh)
+sh -c '
+cleanup() { kill "$child" 2> /dev/null; wait "$child" 2> /dev/null; }
+trap cleanup EXIT
+trap "exit 0" TERM INT
+sleep 300 &
+child=$!
+wait "$child"
+' fake-dropbear > /dev/null 2>&1 &
+echo $! > "$r/var/local/aristotle/dropbear.pid"
+: > "$r/calls"
+run "$r" bin/start.sh
+check "exit status 0" "[ $? = 0 ]"
+check "points to the agent's SSH" "grep -q \"the agent's SSH is up\" $r/mnt/us/extensions/aristotle/usbnet.log"
+check "no second dropbear, module or firewall change" "! grep -q -e '^dropbear' -e '^modprobe' -e '^rmmod' -e '^iptables' $r/calls"
+kill "$(cat "$r/var/local/aristotle/dropbear.pid")" 2> /dev/null
+echo 99999999 > "$r/var/local/aristotle/dropbear.pid"
+kill "$(cat "$r/var/run/aristotle-dropbear.pid")" 2> /dev/null
+rm -f "$r/var/run/aristotle-dropbear.pid"
+run "$r" bin/start.sh
+check "a stale agent pid file does not count" "called $r 'dropbear '"
+
 echo "uninstall removes everything"
 r=$(installed uninstall)
 dropbear=$(cat "$r/var/run/aristotle-dropbear.pid")

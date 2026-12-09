@@ -55,6 +55,10 @@ No internet connection is needed for the USB link.
 
 3. Eject the drive and choose **KUAL > Aristotle > Install agent** for
    persistent access, or **Start USB network once (manual)** for this boot.
+   With the agent installed, its SSH is already up in network mode, and the
+   manual option only reports that. The agent reads keys from its own state
+   directory, so after you edit `authorized_keys` on the drive, choose
+   **Install agent** again.
 4. Keep the cable connected. Configure the host profile:
 
    ```sh
