@@ -14,6 +14,7 @@ are its section below.
 
 ### Fixed
 
+- Make *Start USB network once (manual)* report the agent's SSH instead of failing when the agent's dropbear already listens.
 - Stop idle polling outside the library, use worker notifications, and honor relative hold deadlines.
 - Keep idle clocks from refreshing the panel and avoid forced flashes when waking Last screen.
 - Save fewer reading checkpoints and make release timing logs opt-in with `ARISTOTLE_PERF=1`.
