@@ -4,14 +4,13 @@ Aristotle replaces the Kindle Paperwhite 4's interface. Read the [architecture](
 
 ## Iteration speed
 
-Iterate as fast as the goal allows, and reach the goal in full. The loop from an edit to a seen result takes seconds. A slower test, build or script is a defect: find the cause and fix it before you go on.
+Fast iteration comes first, because slow work keeps us from reaching our potential. Fix what slows us down before you go on, and still reach the goal in full.
 
-- Think from first principles: ask how fast the hardware and the problem allow this to be, measure how far you are from that limit, and remove what wastes the time.
-- Write data work and anything that runs again in C++ or Blood. Use Python for ML code and ready libraries, and the shell for a few commands. Keep the language of existing code unless it is slow and in your way.
-- Before a run over much data, optimize on a small sample: a better algorithm first, then flat arrays, SIMD and all useful threads. Check the result, estimate the whole time, and only then start the full run.
-- Test everything the change can break, and nothing else. Then push and merge at once, in small finished parts.
-- Run no end-to-end tests or whole suites unless the change cannot be checked in a smaller way. Add no CI/CD.
-- A short downtime in production is acceptable when it gets the result sooner. Know the way back and lose no data.
+- **Slow tests:** optimize them at once. Run only what the change can break, and end-to-end tests only when nothing smaller can check it.
+- **Slow builds:** optimize them at once, until an edit shows its result in seconds.
+- **Slow scripts and data jobs:** optimize them at once, on a small sample, before the full run.
+- **Slow plans:** think from first principles. Ask how fast it could be at the limit, and turn three hours into one.
+- **Slow shipping:** merge small parts as soon as they work, without CI/CD. A short downtime is acceptable, lost data is not.
 
 ## Ground rules
 
